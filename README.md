@@ -1,15 +1,12 @@
-<div align="center">
-
 # @galaxy-stack/orbit-i18n
 
+[![npm version](https://img.shields.io/npm/v/@galaxy-stack/orbit-i18n.svg)](https://www.npmjs.com/package/@galaxy-stack/orbit-i18n)
+[![docs](https://img.shields.io/badge/docs-galaxy--orbit--framework.vercel.app-blue)](https://galaxy-orbit-framework.vercel.app)
+
+Part of the [Orbit framework](https://github.com/galaxy-orbit/packages) — a NestJS-style backend framework for [Bun](https://bun.sh).
 **Internationalization for Orbit** — nested translations, interpolation, fallbacks, request locale resolution.
 
-[![npm version](https://img.shields.io/npm/v/@galaxy-stack/orbit-i18n.svg)](https://www.npmjs.com/package/@galaxy-stack/orbit-i18n)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-</div>
-
-Part of the [Orbit framework](https://github.com/galaxy-orbit/orbit) — a NestJS-style backend framework for [Bun](https://bun.sh).
+Part of the [Orbit framework](https://github.com/galaxy-orbit/packages) — a NestJS-style backend framework for [Bun](https://bun.sh).
 
 ## Installation
 
