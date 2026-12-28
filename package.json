@@ -1,6 +1,6 @@
 {
   "name": "@galaxy-stack/orbit-i18n",
-  "version": "0.6.3",
+  "version": "0.6.4",
   "description": "Internationalization for Orbit \u2014 nested translations, interpolation, fallbacks, request locale resolution",
   "type": "module",
   "main": "./dist/index.js",
@@ -20,7 +20,7 @@
     "changeset": "changeset"
   },
   "dependencies": {
-    "@galaxy-stack/orbit-core": "^0.4.0"
+    "@galaxy-stack/orbit-core": "^0.5.0"
   },
   "devDependencies": {
     "@types/bun": "latest",
